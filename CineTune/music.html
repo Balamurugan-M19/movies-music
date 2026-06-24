@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Music | CineTunes</title>
+
+<link rel="stylesheet" href="css/music.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+CineTunes
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="movie.html">Movies</a>
+<a href="music.html">Music</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="login.html">Login</a>
+</nav>
+
+</header>
+
+
+<section class="music">
+
+<h2>Top Music Albums</h2>
+
+<div class="cards">
+
+<!-- CARD 1 -->
+
+<div class="card">
+
+<img src="music.1.jpg">
+
+<div class="content">
+
+<h3>Night Beats</h3>
+
+<p>Pop • Trending</p>
+
+<audio id="song1">
+<source src="song1.mp3" type="audio/mp3">
+</audio>
+
+<button onclick="playSong('song1')">
+Play Now
+</button>
+
+</div>
+
+</div>
+
+
+<!-- CARD 2 -->
+
+<div class="card">
+
+<img src="music.2.jpg">
+
+<div class="content">
+
+<h3>Dream Melody</h3>
+
+<p>Melody • Chill</p>
+
+<audio id="song2">
+<source src="song2.mp3" type="audio/mp3">
+</audio>
+
+<button onclick="playSong('song2')">
+Play Now
+</button>
+
+</div>
+
+</div>
+
+
+<!-- CARD 3 -->
+
+<div class="card">
+
+<img src="music.3.jpg">
+
+<div class="content">
+
+<h3>Sound Wave</h3>
+
+<p>Electronic • Hits</p>
+
+<audio id="song3">
+<source src="song3.mp3" type="audio/mp3">
+</audio>
+
+<button onclick="playSong('song3')">
+Play Now
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="banner">
+
+<h2>
+Feel Every Beat
+</h2>
+
+</section>
+
+
+<footer>
+
+© 2026 CineTunes
+
+</footer>
+
+
+<script>
+
+function playSong(id){
+
+let songs=document.querySelectorAll("audio");
+
+songs.forEach(song=>{
+song.pause();
+song.currentTime=0;
+});
+
+document.getElementById(id).play();
+
+}
+
+</script>
+
+</body>
+
+</html>

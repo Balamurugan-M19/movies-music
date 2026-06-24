@@ -1,0 +1,23 @@
+body{
+
+background:black;
+
+color:white;
+
+}
+
+.about{
+
+padding:150px;
+
+text-align:center;
+
+}
+
+.about h1{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
